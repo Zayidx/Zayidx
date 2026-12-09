@@ -1,11 +1,11 @@
 <div align="center">
 
 ### `farid indrawan` · `@zayidx`
-`information systems` · `web & data` · `bekasi`
+`information systems` · `web, data & side projects` · `bekasi`
 
 </div>
 
-> Building practical software, structured data workflows, and side projects—from web apps and databases to custom tools and hardware experiments.
+> Building practical web apps, structured data & reporting workflows, and hands-on side projects—from databases and automation tools to microcontroller experiments.
 
 <br />
 
@@ -19,6 +19,21 @@
 
 <div align="center">
   <img src="https://raw.githubusercontent.com/Zayidx/Zayidx/snake-output/snake.svg" alt="Snake animation" />
+</div>
+
+<br />
+
+<div align="center">
+
+#### `highlights`
+
+| Area | Details |
+| :--- | :--- |
+| **Background** | Information Systems student at Universitas Terbuka · RPL graduate (`SMKN 1 Kota Bekasi`) |
+| **Selected Repos** | `PerpustakaanUKOM` · `Siho` (Hotel Management & Reservation Web App) |
+| **Data & Tooling** | Operational data & stock reporting, SQL (`MySQL`), Excel, and Python CLI/automation scripts |
+| **Experiments** | Flutter apps, custom plugins/tools, and embedded systems (`Raspberry Pi` & `ESP32`) |
+
 </div>
 
 <br />
